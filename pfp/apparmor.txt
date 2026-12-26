@@ -1,0 +1,72 @@
+# Strict profile for PFP, after HA's documented example. The Supervisor replaces
+# the profile name with the app's full slug.
+# The rules are written for AppArmor 3.0, as HA's own Supervisor profile is.
+# Without this line the parser uses whatever feature list it is set up with; the
+# one in HA's test container cannot express Unix sockets for a newer kernel, and
+# the app then does not start.
+abi <abi/3.0>,
+
+#include <tunables/global>
+
+profile pfp flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+
+  # Stopping: Docker signals the server; the server signals its own Tesseract.
+  signal (receive) peer=unconfined,
+  signal (receive) peer=docker-default,
+  signal (send, receive) peer=@{profile_name},
+
+  # TCP over IPv4 only. No raw, packet or netlink sockets, and no capabilities.
+  network inet stream,
+  # Python and asyncio use local socket pairs.
+  network unix stream,
+
+  # What may be started: `env`, which drops the Supervisor token, then Python,
+  # and Tesseract for text recognition. Children stay in this profile.
+  /usr/bin/env rix,
+  /bin/busybox rix,
+  /opt/pfp/bin/python{,3,3.14} rix,
+  /usr/local/bin/python3{,.14} rix,
+  /usr/bin/tesseract rix,
+
+  # Read-only code and data of the image.
+  / r,
+  /opt/pfp/{,**} r,
+  /opt/pfp/**.so{,.*} mr,
+  /usr/local/lib/{,**} r,
+  /usr/local/lib/**.so{,.*} mr,
+  /lib/{,**} mr,
+  /usr/lib/{,**} mr,
+  /usr/share/tessdata/{,**} r,
+  /usr/share/zoneinfo/{,**} r,
+  /etc/ssl/openssl.cnf r,
+  /etc/{ld-musl-*.path,localtime,hosts,resolv.conf,nsswitch.conf,passwd,group,mime.types} r,
+
+  # Temporary files: the self-check's database and Tesseract's output.
+  /tmp/ r,
+  /tmp/** rwk,
+  /dev/null rw,
+  /dev/urandom r,
+  /dev/shm/ r,
+
+  # The self-check reads free memory, and free space of the data folder. PFP
+  # stores nothing there yet.
+  @{PROC}/meminfo r,
+  /data/ r,
+
+  # What the Python runtime reads about itself and the machine.
+  @{PROC}/sys/net/core/somaxconn r,
+  @{PROC}/sys/vm/overcommit_memory r,
+  owner @{PROC}/@{pid}/{fd/,maps,mounts,stat,status,cgroup} r,
+  /sys/devices/system/cpu/{,**} r,
+  /sys/fs/cgroup/{,**} r,
+
+  deny @{PROC}/*/environ r,
+
+  # Deliberately no rule for the Supervisor's API socket. Do not add one.
+  # AppArmor checks a connection against the path the Supervisor created the
+  # socket under (/run/os/supervisor/apps/<slug>/ with Supervisor 2026.12), not
+  # the path PFP sees (/run/supervisor/api/). No rule may cover /run/os/ or
+  # /run/supervisor/. The socket also belongs to root with mode 0600, and PFP
+  # runs without root and capabilities: keep that too.
+}
