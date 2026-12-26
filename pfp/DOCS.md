@@ -2,14 +2,26 @@
 
 Privé-app.
 
-**Voer nog geen echte gegevens in.** Tot een latere versie ziet iedere beheerder van
-Home Assistant die de app opent alles wat erin staat.
+**Voer nog geen echte gegevens in.** Dat kan pas na de volgende versie en een geslaagde proef
+met het terugzetten van een backup.
+
+Alleen de twee gekoppelde accounts komen erin, elk met een code uit een authenticator-app.
+PFP gaat op slot na een tijd zonder gebruik en als je weggaat of de pagina ververst.
+In een browser kan daarnaast een passkey. Bevestig die alleen als je dat zelf hebt gestart.
+
+Installeer alleen apps en dashboardkaarten die je vertrouwt. Een kwaadwillende app of kaart
+kan meelezen terwijl PFP open is, daarna nog tot 12 uur doorgaan nadat je PFP hebt verlaten,
+en bewaren wat je hebt getypt, ook de papieren sleutel. PFP kan dat niet voorkomen. Met
+**Nu vergrendelen** ga je op al je apparaten op slot.
+
+Is iemand in je Home Assistant-account geweest, beveilig dan eerst dat account, en gebruik
+daarna pas de papieren sleutel.
 
 ## Gebruik
 
 1. Zet op de pagina van de app **Toon in zijbalk** aan.
 2. Start de app en open **Financiën** in de zijbalk.
-3. Kies **Zelfcontrole uitvoeren** om te zien of alles werkt.
+3. Kies **Zelfcontrole uitvoeren** om te zien of alles werkt, en stel daarna in.
 
 ## Bij problemen
 

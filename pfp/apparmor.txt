@@ -16,10 +16,18 @@ profile pfp flags=(attach_disconnected,mediate_deleted) {
   signal (receive) peer=docker-default,
   signal (send, receive) peer=@{profile_name},
 
-  # TCP over IPv4 only. No raw, packet or netlink sockets, and no capabilities.
+  # TCP over IPv4 only. No raw, packet or netlink sockets.
   network inet stream,
   # Python and asyncio use local socket pairs.
   network unix stream,
+
+  # For the first step alone (src/pfp/start.py), which runs as root and then becomes
+  # user 1000 without capabilities for good. The server cannot use these: it has none,
+  # an empty bounding set and no_new_privs.
+  capability chown,   # hand /data over to user 1000, after installing or a restore
+  capability setpcap, # empty the bounding set
+  capability setgid,  # leave the root group and become group 1000
+  capability setuid,  # become user 1000
 
   # What may be started: `env`, which drops the Supervisor token, then Python,
   # and Tesseract for text recognition. Children stay in this profile.
@@ -49,15 +57,18 @@ profile pfp flags=(attach_disconnected,mediate_deleted) {
   /dev/urandom r,
   /dev/shm/ r,
 
-  # The self-check reads free memory, and free space of the data folder. PFP
-  # stores nothing there yet.
+  # PFP's storage, and the only place it keeps anything: read, write (which covers
+  # creating, renaming, removing and a change of owner) and the file locks of SQLite.
+  /data/ rw,
+  /data/** rwk,
+
+  # The self-check reads free memory.
   @{PROC}/meminfo r,
-  /data/ r,
 
   # What the Python runtime reads about itself and the machine.
   @{PROC}/sys/net/core/somaxconn r,
   @{PROC}/sys/vm/overcommit_memory r,
-  owner @{PROC}/@{pid}/{fd/,maps,mounts,stat,status,cgroup} r,
+  owner @{PROC}/@{pid}/{fd/,maps,mounts,mountinfo,stat,status,cgroup} r, # mountinfo: cryptography
   /sys/devices/system/cpu/{,**} r,
   /sys/fs/cgroup/{,**} r,
 
