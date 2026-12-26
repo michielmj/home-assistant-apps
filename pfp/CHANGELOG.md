@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 2027.1.2
+
+- Nieuw uiterlijk, met het menu aan de zijkant of achter de knop **Menu**. Wat later komt
+  staat er al in, maar kun je nog niet openen.
+- De begroeting volgt nu de tijd van de dag, en de datum van vandaag staat erbij.
+- De zelfcontrole doet hetzelfde als eerst. Het versienummer staat eronder.
+- Als de app geen antwoord geeft, zegt de pagina dat en kun je het opnieuw proberen.
+
 ## 2027.1.1
 
 - Installeren en bijwerken gaan nu met knoppen in de app store van Home Assistant. Een
