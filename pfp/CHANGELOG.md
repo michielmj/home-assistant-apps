@@ -1,5 +1,32 @@
 # Wijzigingen
 
+## 2027.1.4
+
+**Voer nog geen echte gegevens in.** Dat kan pas als je deze versie op je eigen Pi hebt
+gecontroleerd en goedgekeurd.
+
+- Nieuw: vastleggen wie erbij horen, welke bedrijven er zijn en wie welk deel heeft.
+- Nieuw: **Posten**. Wat je hebt, betaalt en ontvangt, met bedrag, eigenaren en als je wilt
+  de rekening waarvan het wordt betaald. **Vandaag** telt ze op, elke munt apart.
+- Een post kan **privé**. De ander ziet dan alleen de som ervan, in de totalen. Staat er
+  maar één privépost in een som, dan is die som het bedrag van die post.
+- Nieuwe schermen om in te stellen, te ontgrendelen en alles te beheren, met **Nu
+  vergrendelen** op elk scherm. Na een verandering in hoe je binnenkomt, zegt PFP dat bij de
+  volgende keer ontgrendelen.
+- **Vertrouwde app.** In de app van Home Assistant op je telefoon kun je die app met een code
+  vertrouwen. Kom je dan binnen 10 minuten terug (of binnen je eigen tijd tot op slot, als
+  die korter is), dan hoef je geen code te typen. Wie in die
+  tijd je ontgrendelde telefoon heeft, kan erin, en erin blijven tot uiterlijk 12 uur na het
+  ontgrendelen. Dat geldt ook voor een kwaadwillende app of kaart in Home Assistant.
+- Soms bleef de pagina in Home Assistant leeg (gezien op een iPhone en in Safari). PFP tekent
+  de pagina nu zelf opnieuw. **Dit is een lapmiddel:** op een iPhone is niet bewezen dat het
+  helpt. Blijft de pagina leeg, tik dan op de menuknop van Home Assistant.
+- Bijwerken is alleen op **Update** drukken, met **Bewaar een back-up van de laatste versie**
+  aan. Er gaat niets verloren: jullie accounts, authenticator-apps, papieren sleutel,
+  passkeys en logboek blijven. Ga je terug naar 2027.1.3, dan zet je die back-up terug: PFP
+  vraagt dan om de papieren sleutel, je voegt je passkeys opnieuw toe, en wat je na het
+  bijwerken hebt ingevoerd is weg.
+
 ## 2027.1.3
 
 **Voer nog geen echte gegevens in.** Dat kan pas na de volgende versie en een geslaagde proef

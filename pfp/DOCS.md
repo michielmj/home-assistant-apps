@@ -2,11 +2,13 @@
 
 Privé-app.
 
-**Voer nog geen echte gegevens in.** Dat kan pas na de volgende versie en een geslaagde proef
-met het terugzetten van een backup.
+**Voer nog geen echte gegevens in.** Dat kan pas als je deze versie op je eigen Pi hebt
+gecontroleerd en goedgekeurd.
 
 Alleen de twee gekoppelde accounts komen erin, elk met een code uit een authenticator-app.
 PFP gaat op slot na een tijd zonder gebruik en als je weggaat of de pagina ververst.
+Alleen in een app van Home Assistant die je zelf in PFP hebt vertrouwd, kun je nog 10 minuten
+terugkomen zonder code, of binnen je eigen tijd tot op slot als die korter is.
 In een browser kan daarnaast een passkey. Bevestig die alleen als je dat zelf hebt gestart.
 
 Installeer alleen apps en dashboardkaarten die je vertrouwt. Een kwaadwillende app of kaart
