@@ -1,5 +1,29 @@
 # Wijzigingen
 
+## 2027.1.8
+
+- **Eén formulier voor een contract.** Kies je bij **Posten** een verzekering, lening,
+  abonnement of ander contract, dan krijg je het formulier van het contract, met wat je al had
+  getypt.
+- **Meer soorten,** zoals huur, onderhoud en storingsdienst, parkeren, openbaar vervoer, private
+  lease, opslagruimte, vakbond, donatie, cloudopslag, betaalpakket en verzekeringen voor
+  huisdier, boot, ongevallen en arbeidsongeschiktheid.
+- **Staat jouw soort er niet bij,** kies dan bijvoorbeeld **Ander contract** of **Andere
+  verzekering** en typ zelf een naam, zoals ‘Parkeervergunning’. Die naam staat daarna bovenaan
+  bij de soorten die jullie al gebruiken.
+- Voor veel van de nieuwe soorten kent Financiën nog geen regels over opzeggen. Kijk daarvoor
+  in het contract zelf.
+- **Meer documenten bij een contract:** met **Nog een document toevoegen**. Bij elk document
+  kun je aangeven wat het is: polis of contract, voorwaarden, rekening, brief of anders.
+- **Voorwaarden bij een contract zetten:** leest Claude voorwaarden en geen contract, dan kun je
+  het document bij een contract zetten dat er al is. Aan het contract zelf verandert niets.
+- **Nieuwe papieren sleutel:** valt de verbinding weg bij het bevestigen, dan zoekt Financiën
+  uit welke sleutel telt en zegt dat. Bewaar tot dan beide. Zo gaat het ook bij het instellen,
+  meedoen en een andere authenticator-app: gooi niets weg voordat Financiën zegt wat geldt.
+- **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar
+  een back-up van de laatste versie** aan: terug naar 2027.1.7 kan alleen met die back-up, en
+  wat je na het bijwerken invoert is dan weg.
+
 ## 2027.1.7
 
 - **Er is een adviseur.** Claude bekijkt alles samen en zet op **Overzicht** en **Contracten**
