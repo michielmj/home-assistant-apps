@@ -1,5 +1,26 @@
 # Wijzigingen
 
+## 2027.1.6
+
+**Voer nog geen echte gegevens in.** Dat kan pas als je deze versie op je eigen Pi hebt
+gecontroleerd en goedgekeurd.
+
+- **Claude leest documenten.** Kies bij een document **Naar Claude**, en Claude stelt voor wat
+  erin staat. Jij controleert het; niets telt voordat je op **Bevestigen** drukt. Kies je niets,
+  of **Thuis houden**, dan gaat het nergens heen.
+- **Er is een sleutel nodig** uit de Claude Console van Anthropic. Stel daar eerst een
+  bestedingsgrens in; de stappen staan in de handleiding. De sleutel voer je met een code in
+  onder **Beheer**, **Kosten van Claude**.
+- **Wat er meegaat:** het hele bestand, of plaatjes van de bladzijden die je kiest, met alles
+  wat erop staat, ook namen, adressen en nummers. Niets anders uit Financiën. Alleen al het
+  tellen van de kosten stuurt het document naar Anthropic, en wat verstuurd is, haal je niet
+  terug.
+- **Het kost geld,** in dollars, bij Anthropic. Voor het versturen zie je wat het ongeveer en
+  hoogstens kost. Financiën houdt zelf op bij 25 dollar per maand.
+- **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar
+  een back-up van de laatste versie** aan: terug naar 2027.1.5 kan alleen met die back-up, en
+  wat je na het bijwerken invoert is dan weg.
+
 ## 2027.1.5
 
 **Voer nog geen echte gegevens in.** Dat kan pas als je deze versie op je eigen Pi hebt
