@@ -1,8 +1,8 @@
-# Keys that are left out keep HA's default, which grants nothing: no ports, host
+# Keys that are left out keep HA's default, which grants nothing: no host
 # network, HA, Supervisor or auth API, mapped folders or extra privileges.
 name: Financiën
 slug: pfp
-version: "2027.1.8"
+version: "2027.1.9"
 description: Privé-app, alleen te installeren met een sleutel.
 arch:
   - aarch64
@@ -12,6 +12,12 @@ arch:
 init: false
 ingress: true
 ingress_port: 8099
+# The one port for Claude Chat, closed unless it is opened (the guide). The
+# pages are never on it.
+ports:
+  8100/tcp: null
+ports_description:
+  8100/tcp: Alleen voor Claude Chat, achter je eigen proxy
 panel_admin: true
 # PFP stops during a backup, so that the copy of the database is complete.
 backup: cold

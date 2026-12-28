@@ -1,5 +1,37 @@
 # Wijzigingen
 
+## 2027.1.9
+
+- **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar
+  een back-up van de laatste versie** aan: terug naar de vorige versie kan alleen met die
+  back-up, en wat je na het bijwerken invoert is dan weg.
+- **Een bericht op je telefoon:** “Er is iets nieuws in Financiën.” Verder staat er niets in:
+  geen naam, bedrag of onderwerp. Het staat **uit** tot je het zelf aanzet onder **Beheer**,
+  **Berichten**, ieder voor de eigen telefoon.
+- **Eenmalig instellen:** je maakt in Home Assistant één automatisering met de tekst die
+  Financiën je geeft, en stuurt een proefbericht. Pas als dat lukt, komen er vanzelf
+  berichten. Financiën krijgt geen rechten in Home Assistant.
+- **Wanneer:** na het maandelijkse advies, bij iets nieuws dat dringend is, en als een van
+  jullie iets moet doen voordat er weer advies komt. Hoogstens één per dag, en niet tussen
+  22.00 en 8.00 uur. Iets over een persoonlijke post gaat alleen naar de eigenaar.
+- **Het menu is anders ingedeeld.** **Toevoegen** is nu het ronde plusje bovenaan, naast
+  **Beheer**. Op een telefoon is **Nu vergrendelen** het slotje rechtsboven; het doet hetzelfde.
+- De pagina’s **Overzicht** en **Contracten** staan op een eigen regel daaronder. Past die regel
+  niet op je scherm, bijvoorbeeld met grote letters, dan schuif je hem opzij of gebruik je de
+  pijltjes.
+- **Claude Chat, als proef.** Onder **Beheer**, **Claude Chat**, koppel je de Claude-app aan
+  Financiën met een sleutel. **De proef gebruikt alleen verzonnen gegevens: niets van jullie
+  zelf gaat naar Claude Chat.** Zo proberen we eerst of de weg werkt.
+- **Wat de sleutel mag,** kies je bij het maken: **Alleen opzoeken** of **Opzoeken en advies
+  geven** (de punten van het verzonnen geldoverleg inleveren). Aan jullie gegevens verandert niets.
+- **Uit tot je zelf een sleutel maakt.** Je hebt er een eigen adres op internet voor nodig; de
+  handleiding zegt hoe. Ieder maakt en verbreekt alleen de eigen verbinding.
+- **Wat je ziet:** wanneer Claude het laatst iets vroeg en welk soort vraag. Niet de woorden en
+  niet het antwoord. Alleen de ingeleverde punten van de proef zie je helemaal. Jullie zien
+  dat van elkaar.
+- **Een sleutel is er maar één keer te zien.** Vraagt Claude 45 dagen niets, dan stopt de
+  verbinding. Komen er veel verkeerde sleutels binnen, dan staat dat bij **Claude Chat**.
+
 ## 2027.1.8
 
 - **Eén formulier voor een contract.** Kies je bij **Posten** een verzekering, lening,

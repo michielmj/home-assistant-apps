@@ -22,8 +22,14 @@ profile pfp flags=(attach_disconnected,mediate_deleted) {
   # AppArmor cannot name a host or a port, so the code and its checks do that.
   network inet stream,
   network inet dgram,
-  # Python and asyncio use local socket pairs.
+  # Python and asyncio use local socket pairs, and so does the link to the gateway.
   network unix stream,
+
+  # The first step alone, as root and before `no_new_privs`, puts the gateway's process
+  # into the profile `gateway` below (src/pfp/start.py). The server cannot: under
+  # `no_new_privs` the kernel refuses a change to another profile.
+  change_profile -> @{profile_name}//gateway,
+  owner @{PROC}/@{pid}/attr/apparmor/current rw,
 
   # For the first step alone (src/pfp/start.py), which runs as root and then becomes
   # user 1000 without capabilities for good. The server cannot use these: it has none,
@@ -86,4 +92,50 @@ profile pfp flags=(attach_disconnected,mediate_deleted) {
   # the path PFP sees (/run/supervisor/api/). No rule may cover /run/os/ or
   # /run/supervisor/. The socket also belongs to root with mode 0600, and PFP
   # runs without root and capabilities: keep that too.
+
+  # The gateway, which faces the internet: its own, far smaller set of rules
+  # (docs/m4-1-gateway-process.md). It is handed its listening socket and its link to the
+  # core, reads Python and PFP's code and writes nothing. Its filter of system calls
+  # (pfp/gateway/confine.py) refuses `connect`, which AppArmor cannot.
+  profile gateway flags=(attach_disconnected,mediate_deleted) {
+    #include <abstractions/base>
+
+    # The first step changes into this profile while still root, and only then gives up
+    # its rights: these three are for that. The gateway itself has no capability, an
+    # empty bounding set and no_new_privs, so it cannot use them.
+    capability setpcap,
+    capability setgid,
+    capability setuid,
+
+    signal (receive) peer=unconfined,
+    signal (receive) peer=docker-default,
+
+    # The sockets it is handed, and the pair that Python's loop makes for itself.
+    network inet stream,
+    network unix stream,
+
+    # Python, started once by the first step, after the change into this profile.
+    /opt/pfp/bin/python{,3,3.14} rix,
+    /usr/local/bin/python3{,.14} rix,
+
+    / r,
+    /opt/pfp/{,**} r,
+    /opt/pfp/**.so{,.*} mr,
+    /usr/local/lib/{,**} r,
+    /usr/local/lib/**.so{,.*} mr,
+    /lib/{,**} mr,
+    /usr/lib/{,**} mr,
+    /etc/{ld-musl-*.path,localtime} r,
+    /usr/share/zoneinfo/{,**} r,
+    /dev/null rw,
+    /dev/urandom r,
+    # To see that the change into this profile worked.
+    owner @{PROC}/@{pid}/attr/apparmor/current r,
+
+    deny /data/** rwklx,
+    deny @{PROC}/*/environ r,
+    # libffi, which comes with `ctypes` (the filter of system calls), reads this to see
+    # whether SELinux is on. It does without; refused without a line in the kernel's log.
+    deny @{PROC}/@{pid}/mounts r,
+  }
 }

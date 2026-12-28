@@ -1,2 +1,4 @@
-# PFP has no options or ports, so HA's settings page has no texts to translate.
+# PFP has no options. Its one port is for Claude Chat and is closed by default.
 configuration: {}
+network:
+  8100/tcp: "Claude Chat, achter je eigen proxy. Leeg laten sluit de poort."
