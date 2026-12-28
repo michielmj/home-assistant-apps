@@ -1,5 +1,25 @@
 # Wijzigingen
 
+## 2027.1.7
+
+- **Er is een adviseur.** Claude bekijkt alles samen en zet op **Overzicht** en **Contracten**
+  wat nu telt. Hij staat **uit** tot een van jullie hem aanzet onder **Beheer**, **Adviseur**,
+  en er gaat niets voor een advies naar Claude voordat wie hem aanzet heeft gelezen wat hij te
+  zien krijgt. Dat is genoeg voor jullie allebei.
+- **Wat er meegaat:** namen, bedragen, contracten en de rest van wat jullie invoerden, ook wat
+  persoonlijk is van jullie allebei. Rekeningnummers, BSN, personnummer en adressen haalt
+  Financiën uit de teksten; er kan er een doorheen glippen.
+- **Vanzelf advies:** kies je een dag voor het geldoverleg, dan start er vanaf dan vanzelf
+  advies. Zonder dag start er niets vanzelf.
+- **Het kost geld,** in dollars, bij Anthropic, met dezelfde sleutel en hetzelfde maandbedrag van
+  hoogstens 25 dollar als voor documenten.
+- **Ideeën voor Financiën:** wat de adviseur miste, en wat jullie zelf willen noteren.
+- **Wisselkoersen:** Financiën haalt zelf de koersen van de ECB op, om
+  bedragen in kronen om te rekenen. Daarvoor gaat er niets van jullie naar buiten.
+- **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar
+  een back-up van de laatste versie** aan: terug naar 2027.1.6 kan alleen met die back-up, en
+  wat je na het bijwerken invoert is dan weg.
+
 ## 2027.1.6
 
 **Voer nog geen echte gegevens in.** Dat kan pas als je deze versie op je eigen Pi hebt

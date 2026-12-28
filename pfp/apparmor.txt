@@ -18,8 +18,8 @@ profile pfp flags=(attach_disconnected,mediate_deleted) {
   signal (send, receive) peer=@{profile_name},
 
   # TCP and, to look up an address, UDP, both over IPv4 only. No raw, packet or netlink
-  # sockets. PFP goes out to Claude only, with a key (pfp.agent); AppArmor cannot name a
-  # host or a port, so the code and its checks do that.
+  # sockets. PFP goes out to the ECB (pfp.rates) and, with a key, to Claude (pfp.agent);
+  # AppArmor cannot name a host or a port, so the code and its checks do that.
   network inet stream,
   network inet dgram,
   # Python and asyncio use local socket pairs.
@@ -50,7 +50,8 @@ profile pfp flags=(attach_disconnected,mediate_deleted) {
   /usr/lib/{,**} mr,
   /usr/share/zoneinfo/{,**} r,
   /etc/ssl/openssl.cnf r,
-  # The certificates that Anthropic's is checked against: a link and its target.
+  # The certificates that a server's is checked against: a link and its target. pfp.rates
+  # names the target itself; Anthropic's client may go by the link.
   /etc/ssl/cert.pem r,
   /etc/ssl/certs/ca-certificates.crt r,
   /etc/{ld-musl-*.path,localtime,hosts,resolv.conf,nsswitch.conf,passwd,group,mime.types} r,

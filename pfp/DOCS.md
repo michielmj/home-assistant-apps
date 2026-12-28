@@ -2,9 +2,6 @@
 
 Privé-app.
 
-**Voer nog geen echte gegevens in.** Dat kan pas als je deze versie op je eigen Pi hebt
-gecontroleerd en goedgekeurd.
-
 Alleen de twee gekoppelde accounts komen erin, elk met een code uit een authenticator-app.
 PFP gaat op slot na een tijd zonder gebruik en als je weggaat of de pagina ververst.
 Alleen in een app van Home Assistant die je zelf in PFP hebt vertrouwd, kun je nog 10 minuten
