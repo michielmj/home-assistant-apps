@@ -1,5 +1,28 @@
 # Wijzigingen
 
+## 2027.1.5
+
+**Voer nog geen echte gegevens in.** Dat kan pas als je deze versie op je eigen Pi hebt
+gecontroleerd en goedgekeurd.
+
+- **‘Privé’ heet nu ‘persoonlijk’, en het is niet meer geheim.** Persoonlijke posten staan niet
+  vanzelf in de lijsten van de ander, maar die kan ze met één tik openen (**Toon ze**), zonder
+  code en zonder bericht aan jou, en kan ze dan lezen en wijzigen. **Dat geldt ook voor wat je
+  eerder op privé hebt gezet.** Wil je niet dat de ander iets ziet, haal het dan weg voordat je
+  bijwerkt.
+- **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar
+  een back-up van de laatste versie** aan: terug naar 2027.1.4 kan alleen met die back-up, en
+  wat je na het bijwerken invoert is dan weg.
+- **Nieuw uiterlijk.** In plaats van het menu aan de zijkant zijn er de tabbladen **Overzicht**
+  en **Contracten** en de knoppen **Toevoegen** en **Beheer**. Bij **Instellingen** kies je je
+  eigen kleuren.
+- **Contracten** met een einddatum, een opzegtermijn en wat erbij hoort. **Overzicht** zegt wat
+  eraan komt, en wat je vroeger invulde blijft te zien.
+- **Ik heb opgezegd:** leg bij een contract vast dat je hebt opgezegd en tot wanneer het nog
+  loopt. Financiën zegt zelf niets op.
+- **Documenten** bewaar je bij je contracten. Ze worden alleen bewaard: er gaat niets naar
+  Claude of ergens anders heen. Ze zitten in de back-up, die daardoor groter wordt.
+
 ## 2027.1.4
 
 **Voer nog geen echte gegevens in.** Dat kan pas als je deze versie op je eigen Pi hebt

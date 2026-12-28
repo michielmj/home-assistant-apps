@@ -11,7 +11,8 @@ abi <abi/3.0>,
 profile pfp flags=(attach_disconnected,mediate_deleted) {
   #include <abstractions/base>
 
-  # Stopping: Docker signals the server; the server signals its own Tesseract.
+  # Stopping: Docker signals the server, which sends the signal on to itself once
+  # it has shut down (uvicorn).
   signal (receive) peer=unconfined,
   signal (receive) peer=docker-default,
   signal (send, receive) peer=@{profile_name},
@@ -29,13 +30,12 @@ profile pfp flags=(attach_disconnected,mediate_deleted) {
   capability setgid,  # leave the root group and become group 1000
   capability setuid,  # become user 1000
 
-  # What may be started: `env`, which drops the Supervisor token, then Python,
-  # and Tesseract for text recognition. Children stay in this profile.
+  # What may be started: `env`, which drops the Supervisor token, then Python.
+  # Children stay in this profile.
   /usr/bin/env rix,
   /bin/busybox rix,
   /opt/pfp/bin/python{,3,3.14} rix,
   /usr/local/bin/python3{,.14} rix,
-  /usr/bin/tesseract rix,
 
   # Read-only code and data of the image.
   / r,
@@ -45,12 +45,11 @@ profile pfp flags=(attach_disconnected,mediate_deleted) {
   /usr/local/lib/**.so{,.*} mr,
   /lib/{,**} mr,
   /usr/lib/{,**} mr,
-  /usr/share/tessdata/{,**} r,
   /usr/share/zoneinfo/{,**} r,
   /etc/ssl/openssl.cnf r,
   /etc/{ld-musl-*.path,localtime,hosts,resolv.conf,nsswitch.conf,passwd,group,mime.types} r,
 
-  # Temporary files: the self-check's database and Tesseract's output.
+  # Temporary files, such as the self-check's database.
   /tmp/ r,
   /tmp/** rwk,
   /dev/null rw,
