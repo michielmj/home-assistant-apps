@@ -2,7 +2,7 @@
 # network, HA, Supervisor or auth API, mapped folders or extra privileges.
 name: Financiën
 slug: pfp
-version: "2027.1.9"
+version: "2027.1.10"
 description: Privé-app, alleen te installeren met een sleutel.
 arch:
   - aarch64

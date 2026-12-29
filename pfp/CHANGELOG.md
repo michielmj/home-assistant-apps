@@ -1,5 +1,23 @@
 # Wijzigingen
 
+## 2027.1.10
+
+- **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar
+  een back-up van de laatste versie** aan: terug naar de vorige versie kan alleen met die
+  back-up, en wat je na het bijwerken invoert is dan weg.
+- **Samen lezen.** Horen documenten bij elkaar, zoals een polis met de rekening erbij, of een
+  brief die je bladzijde voor bladzijde fotografeerde? Voeg ze samen toe en kies **Samen
+  lezen**, of kies ze later bij **Documenten**. Claude leest ze in één keer, voor één prijs die
+  je vooraf ziet. Elk document heeft de keuze **Naar Claude** nodig.
+- **Controleren.** Bij elke waarde staat uit welk document en welke bladzijde ze komt. Zeggen
+  twee documenten iets anders, dan kies jij. De app kiest niets.
+- **Voorwaarden.** Zijn samen gelezen documenten voorwaarden, dan zet je ze in één stap
+  allemaal bij een contract.
+- **Weggooien.** Verkeerd bestand gekozen? **Weggooien** staat bij een document net na het
+  bewaren, tijdens het lezen en bij het controleren.
+- **Thuis houden wint altijd.** Zet een van jullie een document op **Thuis houden**, dan gaat
+  het niet mee, ook niet vanaf een scherm dat al openstond.
+
 ## 2027.1.9
 
 - **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar
