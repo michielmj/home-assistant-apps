@@ -1,5 +1,31 @@
 # Wijzigingen
 
+## 2027.1.11
+
+- **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar
+  een back-up van de laatste versie** aan: terug kan alleen met die back-up, en wat je na het
+  bijwerken invoert is dan weg.
+- **Bankbestanden.** Kies **Toevoegen**, **Bankbestand** en voeg de afschriften toe die je van
+  je rekening downloadt. Onder **Toevoegen** staat welke soorten bestanden kunnen. Je
+  controleert alles voordat er iets wordt bewaard. Klopt een bestand niet met wat Financiën al
+  heeft, dan zie je het verschil en kies je zelf.
+- **Bankrekeningen** staan onder **Beheer**, met saldo, bestanden en regels. Het laatste
+  bestand van een rekening kun je terugnemen.
+- **Maand** is een nieuw tabblad: wat er binnenkwam, wat eruit ging en wat overbleef, per
+  categorie en per rekening, naast wat gewoonlijk is. Wat nog niet compleet is, staat erbij.
+- **Categorieën:** geef een betaling er een met een tik, ook ‘altijd voor deze winkel’.
+  Ongedaan maken kan.
+- **Geld tussen jullie eigen rekeningen** telt niet als uitgave. Weet Financiën het niet zeker,
+  dan vraagt het eerst.
+- **Thuis houden:** een betaling, een partij of een hele rekening kan thuis blijven. In
+  Financiën telt alles gewoon mee; de adviseur krijgt het niet.
+- **De adviseur en jullie transacties:** pas als een van jullie daar akkoord mee is, onder
+  **Beheer**, **Adviseur**. Daar staat wat er meegaat: datum, bedrag, rekening, naam en
+  omschrijving zonder nummers en adressen. Intrekken kan altijd, door ieder van jullie.
+- **Wat opvalt:** na zo’n advies staat op **Maand**, bij de nieuwste complete maand, wat de
+  adviseur zag, met de regels erachter. Zet je daarna iets op thuis houden, dan verdwijnen de
+  kaartjes die erop rusten voor jullie allebei.
+
 ## 2027.1.10
 
 - **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar
