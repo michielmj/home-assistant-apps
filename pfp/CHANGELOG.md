@@ -1,5 +1,28 @@
 # Wijzigingen
 
+## 2027.1.12
+
+- **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar
+  een back-up van de laatste versie** aan: terug kan alleen met die back-up, en wat je na het
+  bijwerken invoert is dan weg.
+- **Vermogen** is een nieuw tabblad: wat jullie hebben en schuldig zijn, bij elkaar, met
+  woningen, eigen bedrijven, beleggingen, geld, andere spullen en leningen. Je ziet ook wat er
+  sinds vorige maand veranderde en waarom, het verloop per maand en wat eraan komt.
+- **Woningen.** Financiën schat wat een woning waard is, met een onder- en bovengrens, uit de
+  officiële waarde (zoals de WOZ-waarde), een waardebepaling of de koopprijs, met de
+  prijsindex van het CBS of SCB. Bij een schatting staat ‘ongeveer’.
+- **Leningen** kunnen uit delen bestaan, met rente, aflossing, rentevast tot en tot wanneer de
+  rente aftrekbaar is.
+- **Sparen:** zet geld apart op een rekening, maak spaardoelen en voer termijndeposito’s in.
+- **Eigen bedrijven** tellen mee met jullie deel van het eigen vermogen uit de jaarcijfers.
+- **Hoe lang het geld meegaat** staat bij Vermogen.
+- **Overzicht en Posten** tellen bezit en schulden nu net als Vermogen. Wat de ander
+  persoonlijk houdt, staat er als één bedrag boven en niet meer in de kaarten en de lijst.
+- **De adviseur** krijgt nu ook het vermogen te zien. Wat dat precies is, staat onder
+  **Beheer**, **Adviseur**. Wat van een kind is en wat jullie thuis houden, gaat niet mee.
+  Advies dat over de oude totalen van bezit of schuld ging, staat niet meer op de pagina;
+  eerdere adviezen kun je nog teruglezen.
+
 ## 2027.1.11
 
 - **Eerst een back-up.** Deze versie verandert de opgeslagen gegevens. Werk bij met **Bewaar

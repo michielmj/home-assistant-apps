@@ -18,7 +18,9 @@ profile pfp flags=(attach_disconnected,mediate_deleted) {
   signal (send, receive) peer=@{profile_name},
 
   # TCP and, to look up an address, UDP, both over IPv4 only. No raw, packet or netlink
-  # sockets. PFP goes out to the ECB (pfp.rates) and, with a key, to Claude (pfp.agent);
+  # sockets. PFP goes out for public files (pfp.rates): exchange rates to www.ecb.europa.eu,
+  # price indexes to opendata.cbs.nl and statistikdatabasen.scb.se; and, with a key, to
+  # Claude at api.anthropic.com (pfp.agent).
   # AppArmor cannot name a host or a port, so the code and its checks do that.
   network inet stream,
   network inet dgram,
